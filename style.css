@@ -199,3 +199,8 @@ footer {
         flex-direction: column;
         gap: 10px;
     }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+}
