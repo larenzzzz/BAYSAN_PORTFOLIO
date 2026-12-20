@@ -1,7 +1,10 @@
-// Simple interactive button in the Contact section
-const helloBtn = document.getElementById('helloBtn');
-const greetingMessage = document.getElementById('greetingMessage');
+document.addEventListener("DOMContentLoaded", function () {
 
-helloBtn.addEventListener('click', function() {
-    greetingMessage.textContent = "Thanks for visiting my portfolio! Feel free to email me anytime.";
-});
+    console.log("Welcome to Franco's Portfolio!");
+
+    const navLinks = document.querySelectorAll('.navbar a');
+
+    navLinks.forEach(function (link) {
+        link.addEventListener('click', function (event) {
+
+            const targetId = this.getAttribute('href');
